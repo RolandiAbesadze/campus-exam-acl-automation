@@ -1,0 +1,7 @@
+core_router:
+  device_type: cisco_ios
+  host: 192.168.220.128
+  port: 2222
+  username: roko
+  password: roko123
+  conn_timeout: 20
